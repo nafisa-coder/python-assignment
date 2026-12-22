@@ -1,0 +1,7 @@
+
+A-101|Rohan Desai|Aug|1800
+A-102|Priya Shah|Aug|2000
+A-103|Amit Patel|Aug|1900
+B-201|Neha Mehta|Sep|1800
+B-202|Raj Shah|Sep|2100
+B-203|Karan Patel|Sep|2000
