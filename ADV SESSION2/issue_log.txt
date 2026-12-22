@@ -1,0 +1,10 @@
+B01,Monsoon Mathematics,Meera Joshi,2026-08-03
+B02,The Silent Garden,Riya Shah,2026-08-04
+B03,Python Basics,Aarav Patel,2026-08-05
+B04,The Blue Ocean,Neha Mehta,2026-08-06
+B05,Learning Java,Rohan Desai,2026-08-07
+B06,Digital Dreams,Kavya Shah,2026-08-08
+B07,The Lost Kingdom,Arjun Mehta,2026-08-09
+B08,Data Science Guide,Priya Patel,2026-08-10
+B09,The Last Chapter,Dev Shah,2026-08-11
+B10,Web Development,Sana Desai,2026-08-12
