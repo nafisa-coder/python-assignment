@@ -1,0 +1,6 @@
+Invalid number in loan request.
+Invalid number in loan request.
+Invalid number in loan request.
+Cannot calculate EMI with zero interest rate.
+Invalid number in loan request.
+Missing information in loan request.
