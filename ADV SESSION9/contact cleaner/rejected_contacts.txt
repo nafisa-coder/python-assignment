@@ -1,0 +1,4 @@
+Raj Mehta,1234567890,380015 - Invalid mobile number
+Pooja Shah,9000000000,056001 - Invalid PIN code
+Nisha Patel,12345,395003 - Invalid mobile number
+Vijay Mehta,12345,056001 - Invalid mobile number, Invalid PIN code
